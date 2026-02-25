@@ -1,0 +1,16 @@
+bin/
+obj/
+
+.vs/
+.user/
+*.suo
+*.user
+*.sln.docstates
+
+packages/
+*.nupkg
+
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
